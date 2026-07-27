@@ -1,0 +1,19 @@
+Summary
+Backend engineer, career changer from data analysis, with strong recent Python work.
+
+Experience
+Backend Engineer, HealthLedger  Feb 2021 - Present
+- Built Python (Django) REST APIs for a healthcare billing platform.
+- Ran services on AWS (ECS, RDS PostgreSQL); improved reliability to 99.9% uptime.
+- Owned database migrations and optimized SQL queries, cutting report time by 60%.
+
+Data Analyst, InsightCo  Jan 2018 - Jan 2021
+- SQL-heavy analytics; wrote Python ETL jobs. Employment gap Jun-Dec 2020 (caregiving).
+
+Skills
+Python, Django, AWS, PostgreSQL, SQL, REST, Docker
+
+Education
+B.A. Economics; Bootcamp: Backend Engineering with Python
+
+Work authorization: authorized to work in the US

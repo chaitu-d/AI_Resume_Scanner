@@ -1,0 +1,22 @@
+Summary
+Senior backend engineer with 8 years building payment and fintech systems. I own
+services end to end and mentor teams.
+
+Experience
+Staff Backend Engineer, PayFlow Inc.  Jan 2020 - Present
+- Led design of a Python microservices platform processing 4M transactions/day.
+- Architected REST APIs on AWS (ECS, Lambda, S3); reduced p99 latency by 40%.
+- Owned PostgreSQL schema and query optimization for the ledger service.
+- Mentored 5 engineers and drove CI/CD adoption with GitHub Actions.
+
+Senior Software Engineer, BankCore  Jun 2016 - Dec 2019
+- Built Python REST services and migrated a monolith to microservices.
+- Managed MySQL databases and improved throughput by 25%.
+
+Skills
+Python, AWS, PostgreSQL, MySQL, REST, microservices, Kubernetes, Docker, CI/CD, Terraform
+
+Education
+B.S. Computer Science
+
+Work authorization: authorized to work in the US

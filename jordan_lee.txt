@@ -1,0 +1,19 @@
+Summary
+Frontend-leaning full-stack developer who recently started backend work.
+
+Experience
+Frontend Engineer, BrightApps  Mar 2021 - Present
+- Built React single-page applications and design systems.
+- Collaborated with backend teams consuming REST APIs.
+- Wrote some Python scripts for build tooling.
+
+Junior Web Developer, PixelWorks  Jul 2019 - Feb 2021
+- HTML, CSS, JavaScript, and jQuery for marketing sites.
+
+Skills
+JavaScript, TypeScript, React, HTML, CSS, Python, SQL, AWS
+
+Education
+Bootcamp certificate, Full-Stack Web Development
+
+Work authorization: authorized to work in the US

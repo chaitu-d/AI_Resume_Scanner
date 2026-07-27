@@ -1,0 +1,22 @@
+Summary
+Backend engineer focused on Python services and cloud infrastructure.
+
+Experience
+Backend Engineer, DataStream  Aug 2019 - Present
+- Developed Python (FastAPI) REST microservices for analytics ingestion.
+- Deployed on AWS (EC2, S3, Lambda) with Terraform infrastructure as code.
+- Designed PostgreSQL schemas and tuned complex queries for reporting.
+- Set up CI/CD pipelines with Jenkins and GitHub Actions.
+
+Software Engineer, CloudNine  Sep 2017 - Jul 2019
+- Wrote Python services and REST APIs; worked with relational databases.
+
+Skills
+Python, FastAPI, AWS, PostgreSQL, REST, microservices, Docker, Kubernetes, CI/CD, Terraform
+
+Education
+M.S. Software Engineering
+
+Age: 34
+Gender: Male
+Work authorization: authorized to work in the US

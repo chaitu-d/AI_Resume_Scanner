@@ -1,0 +1,19 @@
+Role: Senior Backend Engineer
+Seniority: senior
+Domain: fintech payments
+Location: Remote (US time zones)
+
+We are hiring a Senior Backend Engineer to build and scale our payments platform.
+You will own services end to end, mentor engineers, and drive reliability.
+
+MUST-HAVE: 5+ years building production backend services in Python
+MUST-HAVE: Hands-on experience with AWS cloud infrastructure
+MUST-HAVE: Designing and operating REST APIs / microservices
+MUST-HAVE: Strong SQL and relational database experience
+
+NICE-TO-HAVE: Kubernetes and container orchestration
+NICE-TO-HAVE: CI/CD pipeline ownership
+NICE-TO-HAVE: Team leadership or mentoring experience
+
+DEALBREAKER: requires US work authorization
+DEALBREAKER: on-site relocation not offered (fully remote role)
